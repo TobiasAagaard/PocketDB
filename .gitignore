@@ -1,0 +1,17 @@
+# Build output
+/bin/
+*.exe
+*.test
+
+# Coverage and profiles
+*.out
+*.prof
+
+# PocketDB data files created by examples and tests
+*.pdb
+*.pdb-wal
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
